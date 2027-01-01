@@ -36,7 +36,17 @@
                 "command": "json-trimmer.trim",
                 "title": "Trim Trailing Commas"
             }
-        ]
+        ],
+        "configuration": {
+            "title": "JSON Trailing Commas Trimmer",
+            "properties": {
+                "json-trimmer.trimOnSave": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "Trim trailing commas automatically when a JSON or JSONC file is saved."
+                }
+            }
+        }
     },
     "scripts": {
         "vscode:prepublish": "webpack --mode production",
