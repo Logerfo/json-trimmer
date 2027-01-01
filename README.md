@@ -10,6 +10,20 @@
 
 Trims trailing commas in json files.
 
+## Usage
+
+Run the **Trim Trailing Commas** command, or enable automatic trimming on
+save with:
+
+```json
+{
+  "json-trimmer.trimOnSave": true
+}
+```
+
+When enabled, trailing commas are trimmed whenever a `json` or `jsonc`
+file is saved.
+
 # Contributing
 
 If you have suggestions for how close-label could be improved, or want to report a bug, open an issue! We'd love all and any contributions.
